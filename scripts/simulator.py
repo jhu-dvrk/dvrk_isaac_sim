@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
 """Isaac Sim 6.0 ROS 2/CRTK simulator and integration test.
 
 This script intentionally uses no USD robot assets yet. It validates that:

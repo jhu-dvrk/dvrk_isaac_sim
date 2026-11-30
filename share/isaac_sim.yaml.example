@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
 # Local simulator settings. Run colcon build with ISAAC_SIM_DIR set to create
 # isaac_sim.yaml with the Isaac Sim installation path for this machine.
 isaac_sim_dir: null

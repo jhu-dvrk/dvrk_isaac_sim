@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
 """Synchronize kinematic CRTK state with manifest-described USD transforms."""
 
 from __future__ import annotations

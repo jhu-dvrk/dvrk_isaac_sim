@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
 """Isaac Sim camera sensors and ROS 2 image publishers for the virtual ECM."""
 
 from __future__ import annotations

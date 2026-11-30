@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
 from pathlib import Path
 import os
 import re
@@ -134,7 +136,7 @@ if "--dry-run" not in sys.argv and not any(
     _remove_installed_script_links()
 data_files = [
     ("share/ament_index/resource_index/packages", [f"resource/{package_name}"]),
-    (f"share/{package_name}", ["package.xml"]),
+    (f"share/{package_name}", ["package.xml", "LICENSE"]),
     (f"share/{package_name}/share/scenes", [
         str(path) for path in sorted(Path("share/scenes").glob("*.yaml"))
     ]),
@@ -167,6 +169,7 @@ setup(
     zip_safe=True,
     maintainer="Anton Deguet",
     maintainer_email="anton.deguet@jhu.edu",
+    license="MIT",
     entry_points={
         "console_scripts": [
             "clean_cache = dvrk_isaac_sim.clean_cache:main",

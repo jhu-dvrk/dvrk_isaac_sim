@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
 """Benchmark interactive full-cart control, rendering, and RTSP delivery.
 
 This is intentionally an external ROS 2 client.  It exercises DDS delivery

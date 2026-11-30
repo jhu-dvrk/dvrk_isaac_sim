@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
 """Print default patient-cart SUJ frame poses for the Isaac Sim scenes.
 
 Edit the constants below and run this file without arguments.  The output is a

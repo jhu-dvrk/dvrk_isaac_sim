@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
 """Backend-independent CRTK-style models for dVRK Isaac Sim."""
 
 from dvrk_arm_description import RobotConfig, load_robot_config

@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
 """Pure-Python CRTK-style kinematics for the virtual PSM and ECM."""
 
 from __future__ import annotations

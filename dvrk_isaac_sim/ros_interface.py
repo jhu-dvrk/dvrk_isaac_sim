@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
 """ROS 2 CRTK interface for one backend-independent PSM or ECM model."""
 
 from __future__ import annotations

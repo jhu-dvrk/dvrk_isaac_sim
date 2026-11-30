@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
 """Check whether this installed package was built with Isaac Sim configured."""
 
 from __future__ import annotations

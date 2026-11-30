@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
 """Dependency-free URDF kinematics manifest parsing."""
 
 from __future__ import annotations

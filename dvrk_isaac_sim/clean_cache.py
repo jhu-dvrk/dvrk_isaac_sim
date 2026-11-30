@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
 """Remove the generated Isaac Sim asset cache for the current workspace."""
 
 from __future__ import annotations

@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
 """Convert a dvrk_model virtual PSM or ECM Xacro to a cached Isaac USD asset."""
 
 from __future__ import annotations

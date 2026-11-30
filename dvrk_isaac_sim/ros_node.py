@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
 """Standalone ROS 2 node lifecycle for one configured CRTK component."""
 
 from __future__ import annotations

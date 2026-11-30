@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
 """Start the Isaac Sim patient cart with the OpenXR dVRK console."""
 
 from pathlib import Path

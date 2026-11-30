@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
 """Start a configured dVRK Isaac Sim scene through Isaac Sim Python."""
 
 from pathlib import Path
