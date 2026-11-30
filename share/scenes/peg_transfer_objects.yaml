@@ -8,6 +8,7 @@ scene:
     - name: peg_transfer_board
       asset: package://dvrk_isaac_sim/share/assets/peg_transfer/peg_transfer_simulab.urdf
       fixed: true
+      rigid_peg_contacts: true
       position: [0.0, 0.0, 0.033]
     # Each bore starts centered on its peg, 0.25 mm above the board surface.
     - name: triangle_orange_1

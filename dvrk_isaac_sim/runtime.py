@@ -457,6 +457,10 @@ class IsaacSimRuntime:
                 raise ValueError(f"unsupported Isaac scene object asset: {asset_path}")
             _reference_usd(asset_path, prim_path,
                            item.position, item.orientation_xyzw)
+            if settings.get("rigid_peg_contacts") and self.options.collision_backend == "newton":
+                from .newton_contacts import configure_rigid_peg_contacts
+
+                configure_rigid_peg_contacts(stage.GetPrimAtPath(prim_path))
 
     def step(self) -> dict[str, ArmSnapshot]:
         dt = 1.0 / self.options.simulation_rate_hz

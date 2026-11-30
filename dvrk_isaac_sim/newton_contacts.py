@@ -9,6 +9,30 @@ from collections import Counter
 import numpy as np
 
 
+def configure_rigid_peg_contacts(board):
+    """Author stiff contact parameters on the fixed board's rod colliders."""
+    from pxr import Gf, Sdf, Usd, UsdGeom, UsdPhysics
+
+    rods = [
+        prim for prim in Usd.PrimRange(board)
+        if prim.IsA(UsdGeom.Cylinder) and prim.HasAPI(UsdPhysics.CollisionAPI)
+    ]
+    if not rods:
+        raise ValueError(f"No rod colliders found on {board.GetPath()}")
+    for rod in rods:
+        # Higher priority makes the rod's impedance apply at a triangle contact.
+        rod.CreateAttribute("mjc:priority", Sdf.ValueTypeNames.Int).Set(1)
+        rod.CreateAttribute("mjc:solref", Sdf.ValueTypeNames.Float2).Set(Gf.Vec2f(-900000, -700))
+        rod.CreateAttribute("mjc:solimp", Sdf.ValueTypeNames.FloatArray).Set(
+            [0.9999, 0.9999, 0.001, 0.5, 2.0]
+        )
+        # Start resolving contact just before the peg reaches the bore wall.
+        rod.CreateAttribute("mjc:margin", Sdf.ValueTypeNames.Float).Set(0.0005)
+    environment = board.GetParent()
+    environment.CreateAttribute("dvrk:maxContactStep", Sdf.ValueTypeNames.Double).Set(1.0 / 2400.0)
+    environment.CreateAttribute("dvrk:contactGap", Sdf.ValueTypeNames.Double).Set(0.001)
+
+
 class CollisionDisplay:
     """Keep the imported collider geometry hidden in the viewport."""
 
@@ -83,6 +107,14 @@ class NewtonContactWorld:
         self.nconmax = nconmax
         self._contact_high_water = 0
         builder = newton.ModelBuilder()
+        for root in roots:
+            prim = stage.GetPrimAtPath(root)
+            max_contact_step = prim.GetAttribute("dvrk:maxContactStep").Get()
+            if max_contact_step is not None:
+                self.max_step = min(self.max_step, max_contact_step)
+            contact_gap = prim.GetAttribute("dvrk:contactGap").Get()
+            if contact_gap is not None:
+                builder.rigid_gap = min(builder.rigid_gap, contact_gap)
         SolverMuJoCo.register_custom_attributes(builder)
         builder.begin_world()
         for root in roots:
