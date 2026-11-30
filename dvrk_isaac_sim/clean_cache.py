@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
 """Remove Isaac Sim generated assets while retaining the interpreter selection."""
 
 import argparse

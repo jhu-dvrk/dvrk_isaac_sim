@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
 """Isaac Sim runtime and multi-arm simulation loop for dVRK robots."""
 
 from __future__ import annotations

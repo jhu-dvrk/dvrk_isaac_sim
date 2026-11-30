@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
 # Local simulator settings. Select worker Python with DVRK_ISAAC_SIM_PYTHON
 # or set ISAAC_SIM_DIR to an Isaac installation containing python.sh.
 renderer: RaytracedLighting

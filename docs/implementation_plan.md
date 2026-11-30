@@ -104,7 +104,7 @@ remain uppercase in APIs and filenames: `CRTK`, `PSM`, `ECM`, `USD`, and `URDF`.
 - Add Cartesian ECM-view conversion tests independent of ROS middleware.
 - Add package import checks under Python 3.12.
 - Add formatting/linting configuration.
-- Add Apache-2.0 license and replace placeholder maintainer metadata.
+- Add MIT license and replace placeholder maintainer metadata.
 - Decide whether documentation should be installed with the package.
 - Keep repository automation deferred for now; use `colcon test` for local validation.
 

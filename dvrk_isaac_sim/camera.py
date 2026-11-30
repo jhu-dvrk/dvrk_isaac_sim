@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
 """Isaac Sim camera options and video streaming for the virtual ECM."""
 
 from __future__ import annotations

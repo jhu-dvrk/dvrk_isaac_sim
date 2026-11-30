@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
 from dvrk_simulator_base.command_mailbox import CommandMailboxes
 from dvrk_simulator_base.process_worker import worker_main
 

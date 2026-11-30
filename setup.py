@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
 from pathlib import Path
 
 from setuptools import find_packages, setup
@@ -14,7 +16,7 @@ script_files = [
 
 data_files = [
     ("share/ament_index/resource_index/packages", [f"resource/{package_name}"]),
-    (f"share/{package_name}", ["package.xml"]),
+    (f"share/{package_name}", ["package.xml", "LICENSE"]),
     (f"share/{package_name}/share", ["share/isaac_sim.yaml.example"]),
     (f"share/{package_name}/share/dvrk_systems", [
         str(path) for path in sorted(Path("share/dvrk_systems").glob("*.json"))
@@ -45,7 +47,7 @@ setup(
     maintainer="Anton Deguet",
     maintainer_email="anton.deguet@jhu.edu",
     description="ROS 2 and Isaac Sim kinematic simulation for dVRK PSMs and ECMs.",
-    license="Apache-2.0",
+    license="MIT",
     entry_points={
         "console_scripts": [
             "simulator_node = dvrk_isaac_sim.node:main",

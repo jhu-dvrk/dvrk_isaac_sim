@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
 """Convert a dVRK robot to a cached Isaac USD asset."""
 from pathlib import Path
 import sys

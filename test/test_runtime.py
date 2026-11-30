@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
 from pathlib import Path
 
 from ament_index_python.packages import get_package_share_directory

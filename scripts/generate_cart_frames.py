@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
 """Print the historical Isaac cart layout using the shared frame generator."""
 
 from dvrk_simulator_base.cart_frames import yaml_frames

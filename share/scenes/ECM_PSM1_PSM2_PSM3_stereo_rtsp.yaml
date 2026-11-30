@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
 scene:
   name: ECM_PSM1_PSM2_PSM3_stereo_rtsp
   # SUJ Fixed defaults: frame poses are RCM/base poses in world (meters, ROS xyzw).
